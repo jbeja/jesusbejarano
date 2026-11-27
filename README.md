@@ -52,11 +52,14 @@ Then visit http://localhost:8000.
 2. In the repository, go to **Settings > Pages**, choose **Deploy from a branch**,
    and pick the branch and the `/ (root)` folder.
 
-All pages use relative links, so the site works at both `https://<user>.github.io/`
-and `https://<user>.github.io/<repo>/`. The one exception is `404.html`: GitHub
-Pages shows it for missing URLs at any depth, so it uses root links (`/assets/...`).
-These work on a user site (`<user>.github.io`) or a custom domain. If you host the
-site under `/<repo>/`, add the repo name to the paths in `404.html`
-(for example, `/assets/` becomes `/<repo>/assets/`).
+The site is published from the `main` branch of github.com/jbeja/jesusbejarano, at
+https://jbeja.github.io/jesusbejarano/. (The `gh-pages` branch holds the original
+2016–2017 site, kept as a backup.)
+
+All pages use relative links, so they work at any address. The one exception is
+`404.html`: GitHub Pages shows it for missing URLs at any depth, so its links start
+from the site root and include the repo name (`/jesusbejarano/assets/...`). If the site
+moves to a custom domain such as jesusbejarano.com, remove `/jesusbejarano` from
+those paths.
 
 `.nojekyll` tells GitHub Pages to serve the files as they are, without running Jekyll.

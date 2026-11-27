@@ -190,6 +190,23 @@ body {
 	height: auto;
 }
 
+/* When the screenshot links to the live site: a blue frame and a slight lift on hover/focus. */
+.sample-shot a {
+	display: block;
+}
+
+.sample-shot a img {
+	outline: 1px solid #eceff1;
+	transition: outline-color .2s ease, transform .2s ease, box-shadow .2s ease;
+}
+
+.sample-shot a:focus img,
+.sample-shot a:hover img {
+	outline-color: var(--jbejam-blue);
+	transform: translate(-2px, -2px);
+	box-shadow: 7px 7px rgba(84, 110, 122, .12);
+}
+
 /* "Next project" link at the end of a sample. */
 .sample-next {
 	margin-top: 3rem;
