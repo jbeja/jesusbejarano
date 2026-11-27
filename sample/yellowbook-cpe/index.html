@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>yellowbook-cpe.com – Jesús Bejarano</title>
+	<meta name="description" content="Audited and streamlined a slow, plugin-heavy WordPress e-learning site for government auditors, removing 30+ plugins and adding a student dashboard and CPE credit tracking.">
+	<link rel="icon" href="../../assets/img/favicon.ico">
+	<link rel="apple-touch-icon" href="../../assets/img/apple-touch-icon.jpg">
+	<link rel="preload" href="../../assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+	<link rel="stylesheet" href="../../assets/css/fonts.css">
+	<link rel="stylesheet" href="../../assets/css/main.css">
+	<link rel="stylesheet" href="../../assets/css/custom.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header id="header" class="header spread">
+	<!-- Mobile bar: logo + hamburger button (hidden on desktop). -->
+	<nav id="mobileNavigation" class="navigation spread tween affix top top-bar" aria-label="Mobile">
+		<a class="logo tween absolute-center-y" href="../../" aria-label="Jesús Bejarano, home">
+			<svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" width="32" height="33.138" viewBox="0 0 29.999998 31.066779">
+				<g fill="#039be5">
+					<path d="M3.98 4.582V.006h18.672v4.576z"/>
+					<path d="M22.25 0c-3.227 0-6.153 1.797-7.305 4.58h7.004c.087-.007.176-.012.265-.012 1.542 0 2.793 1.155 2.793 2.58-.002 1.32-1.083 2.426-2.504 2.562v.004h-5.442v4.602h5.442v.01l.12-.01h.024v-.002c4.12-.212 7.344-3.356 7.352-7.166C30 3.176 26.55 0 22.25 0zM0 .017v9.695h4.953V.017z"/>
+					<path d="M3.98 26.485v4.576h18.672v-4.575z"/>
+					<path d="M22.25 31.067c-3.227 0-6.153-1.797-7.305-4.582h7.004c.087.01.176.013.265.014 1.542 0 2.793-1.156 2.793-2.58-.002-1.32-1.083-2.427-2.504-2.563v-.004h-5.442V16.75h5.442v-.01l.12.01h.024v.003c4.12.212 7.344 3.355 7.352 7.166 0 3.97-3.45 7.147-7.75 7.147zM0 31.05v-9.695h4.953v9.695z"/>
+				</g>
+			</svg>
+		</a>
+		<button type="button" id="mobileNavigationTrigger" class="hamburger absolute-center-y" aria-expanded="false" aria-label="Open menu" aria-controls="navigation">
+			<span aria-hidden="true"></span>
+		</button>
+	</nav>
+
+	<!-- Main menu: a top bar on desktop, a full-screen menu on mobile. -->
+	<nav id="navigation" class="navigation spread tween affix top top-bar" style="width:100%" aria-label="Main">
+		<div class="top-bar-left">
+			<ul class="menu">
+				<li class="topbar-title">
+					<a id="logo" class="logo tween" href="../../" aria-label="Jesús Bejarano, home">
+						<svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" width="32" height="33.138" viewBox="0 0 29.999998 31.066779">
+							<g fill="#039be5">
+								<path d="M3.98 4.582V.006h18.672v4.576z"/>
+								<path d="M22.25 0c-3.227 0-6.153 1.797-7.305 4.58h7.004c.087-.007.176-.012.265-.012 1.542 0 2.793 1.155 2.793 2.58-.002 1.32-1.083 2.426-2.504 2.562v.004h-5.442v4.602h5.442v.01l.12-.01h.024v-.002c4.12-.212 7.344-3.356 7.352-7.166C30 3.176 26.55 0 22.25 0zM0 .017v9.695h4.953V.017z"/>
+								<path d="M3.98 26.485v4.576h18.672v-4.575z"/>
+								<path d="M22.25 31.067c-3.227 0-6.153-1.797-7.305-4.582h7.004c.087.01.176.013.265.014 1.542 0 2.793-1.156 2.793-2.58-.002-1.32-1.083-2.427-2.504-2.563v-.004h-5.442V16.75h5.442v-.01l.12.01h.024v.003c4.12.212 7.344 3.355 7.352 7.166 0 3.97-3.45 7.147-7.75 7.147zM0 31.05v-9.695h4.953v9.695z"/>
+							</g>
+						</svg>
+					</a>
+				</li>
+			</ul>
+		</div>
+		<div class="top-bar-right">
+			<ul class="menu">
+				<li>
+					<ul class="vertical medium-horizontal menu">
+						<li><a href="../../">Home</a></li>
+						<li><a href="../../about/">About</a></li>
+						<li><a href="../../contact/">Contact</a></li>
+					</ul>
+				</li>
+				<li>
+					<ul class="menu">
+						<li><a aria-label="GitHub (opens in a new tab)" href="https://github.com/jbeja" target="_blank" rel="noopener"><svg aria-hidden="true" focusable="false"><use href="../../assets/svg/sprite.svg#github"></use></svg></a></li>
+						<li><a aria-label="LinkedIn (opens in a new tab)" href="https://ve.linkedin.com/in/jes%c3%bas-bejarano-33677758" target="_blank" rel="noopener"><svg aria-hidden="true" focusable="false"><use href="../../assets/svg/sprite.svg#linkedin"></use></svg></a></li>
+					</ul>
+				</li>
+			</ul>
+		</div>
+	</nav>
+</header>
+
+<main id="main" class="main pale row">
+	<header id="intro" class="intro text-center stack column">
+		<div class="featured line-through">
+			<a class="picture rounded-frame tween" href="../../" aria-hidden="true" tabindex="-1">
+				<img src="../../assets/img/default.svg" alt="">
+			</a>
+		</div>
+		<h1>yellowbook-cpe.com</h1>
+	</header>
+
+	<hr>
+
+	<header class="sample-summary column">
+		<p class="lead">Audited and streamlined a slow, plugin-heavy WordPress e-learning site for government auditors, removing 30+ plugins and adding a student dashboard and CPE credit tracking.</p>
+		<p class="sample-role">WordPress Developer at Ideamaker</p>
+	</header>
+
+	<figure class="sample-shot column">
+		<img class="rise" src="../../assets/img/samples/yellowbook-cpe-detail.png" srcset="../../assets/img/samples/yellowbook-cpe-detail.png 738w, ../../assets/img/samples/yellowbook-cpe-full.png 1440w" sizes="(max-width: 738px) 100vw, 738px" width="738" height="472" alt="yellowbook-cpe.com homepage">
+	</figure>
+
+	<article class="entry-content column">
+		<h3>The client</h3>
+
+		<p>Yellowbook-CPE.com provides continuing professional education (CPE) for government auditors and CPAs. It offers live webinars, public and in-house seminars, self-study e-books and video courses, discounted course bundles and the YBQA certificate program, covering topics such as audit standards, fraud, internal controls and single audits. It is registered with NASBA as a sponsor on the National Registry of CPE Sponsors.</p>
+
+		<h3>The challenge</h3>
+
+		<p>Yellowbook-CPE had outgrown its WordPress setup. Years of adding features through plugins had left the site slow and hard to change:</p>
+
+		<ul>
+			<li><strong>Too many plugins.</strong> Around 80 plugins added weight to every page load.</li>
+			<li><strong>Slow database work.</strong> Poorly written MySQL queries in existing plugins and theme features held the site back.</li>
+			<li><strong>New needs.</strong> Students needed one place to follow their progress and certificates, and their CPE credit records have to meet government auditing standards.</li>
+			<li><strong>No room for downtime.</strong> Students rely on the site for their coursework, so changes could not interrupt them.</li>
+		</ul>
+
+		<h3>The solution</h3>
+
+		<p>As a WordPress developer at Ideamaker, I began with a thorough, organized audit of the whole site and used it to clean up, speed up and extend the platform:</p>
+
+		<ul>
+			<li><strong>Plugin audit:</strong> went through the site plugin by plugin, removing more than 30 of its 80 plugins and replacing the ones still needed with lightweight custom code. The site got faster with every round.</li>
+			<li><strong>Query and caching fixes:</strong> rewrote poorly written MySQL queries in the remaining plugins and theme features, and improved caching.</li>
+			<li><strong>Student dashboard:</strong> one place for students to follow their course progress, manage their certificates and reach the materials they bought.</li>
+			<li><strong>CPE credit tracking:</strong> connected to the courses, it records completed credits and produces completion records that meet government auditing standards.</li>
+			<li><strong>Admin tools:</strong> user management and scheduled notifications for the team.</li>
+			<li><strong>Planned releases:</strong> every update was planned and deployed at night, when nobody was using the site.</li>
+		</ul>
+
+		<h3>Technologies</h3>
+
+		<ul>
+			<li>WordPress and PHP, with custom code replacing third-party plugins</li>
+			<li>MySQL query optimization</li>
+			<li>Caching</li>
+		</ul>
+
+		<h3>Results</h3>
+
+		<p>The site is lighter, faster and easier to run:</p>
+
+		<ul>
+			<li><strong>30+ plugins gone.</strong> More than 30 of the 80 plugins were removed, and performance improved steadily throughout the audit.</li>
+			<li><strong>Everything in one place for students.</strong> Progress, certificates and course materials live in a single dashboard.</li>
+			<li><strong>CPE records handled by the platform.</strong> Completion records are generated automatically instead of by hand.</li>
+			<li><strong>Simpler administration.</strong> The team manages users and notifications from its own admin tools.</li>
+			<li><strong>No interruptions.</strong> Every update shipped without disrupting students.</li>
+		</ul>
+
+		<p><a href="https://yellowbook-cpe.com/" target="_blank" rel="noopener">Visit yellowbook-cpe.com</a></p>
+	</article>
+
+	<nav class="sample-next column" aria-label="Next project">
+		<a href="../politifact/">
+			<span class="sample-next-label">Next project</span>
+			<span class="sample-next-title">politifact.com <span aria-hidden="true">→</span></span>
+		</a>
+	</nav>
+</main>
+
+<footer id="footer" class="footer">
+	<div class="row">
+		<div class="column">
+			<div class="tob-bar">
+				<div class="top-bar-left">
+					<ul class="menu">
+						<li>
+							<p>Designed and developed by <strong>Jesús Bejarano</strong>.</p>
+							<p><small>&copy;&nbsp;<span id="year">2026</span> Jesús Bejarano. All rights reserved.</small></p>
+						</li>
+					</ul>
+				</div>
+				<div class="top-bar-right">
+					<nav aria-label="Social">
+						<ul class="menu simple">
+							<li><a aria-label="GitHub (opens in a new tab)" href="https://github.com/jbeja" target="_blank" rel="noopener"><svg aria-hidden="true" focusable="false"><use href="../../assets/svg/sprite.svg#github"></use></svg></a></li>
+							<li><a aria-label="LinkedIn (opens in a new tab)" href="https://ve.linkedin.com/in/jes%c3%bas-bejarano-33677758" target="_blank" rel="noopener"><svg aria-hidden="true" focusable="false"><use href="../../assets/svg/sprite.svg#linkedin"></use></svg></a></li>
+						</ul>
+					</nav>
+				</div>
+			</div>
+		</div>
+	</div>
+</footer>
+
+<script src="../../assets/js/main.js"></script>
+</body>
+</html>

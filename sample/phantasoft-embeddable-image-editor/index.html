@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Phantasoft’s Image Editor – Jesús Bejarano</title>
+	<meta name="description" content="An embeddable HTML5 image editor that Phantasoft S.R.L. integrates into many of its applications, with cropping, adjustments, filters, web image search and an undoable action history.">
+	<link rel="icon" href="../../assets/img/favicon.ico">
+	<link rel="apple-touch-icon" href="../../assets/img/apple-touch-icon.jpg">
+	<link rel="preload" href="../../assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+	<link rel="stylesheet" href="../../assets/css/fonts.css">
+	<link rel="stylesheet" href="../../assets/css/main.css">
+	<link rel="stylesheet" href="../../assets/css/custom.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header id="header" class="header spread">
+	<!-- Mobile bar: logo + hamburger button (hidden on desktop). -->
+	<nav id="mobileNavigation" class="navigation spread tween affix top top-bar" aria-label="Mobile">
+		<a class="logo tween absolute-center-y" href="../../" aria-label="Jesús Bejarano, home">
+			<svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" width="32" height="33.138" viewBox="0 0 29.999998 31.066779">
+				<g fill="#039be5">
+					<path d="M3.98 4.582V.006h18.672v4.576z"/>
+					<path d="M22.25 0c-3.227 0-6.153 1.797-7.305 4.58h7.004c.087-.007.176-.012.265-.012 1.542 0 2.793 1.155 2.793 2.58-.002 1.32-1.083 2.426-2.504 2.562v.004h-5.442v4.602h5.442v.01l.12-.01h.024v-.002c4.12-.212 7.344-3.356 7.352-7.166C30 3.176 26.55 0 22.25 0zM0 .017v9.695h4.953V.017z"/>
+					<path d="M3.98 26.485v4.576h18.672v-4.575z"/>
+					<path d="M22.25 31.067c-3.227 0-6.153-1.797-7.305-4.582h7.004c.087.01.176.013.265.014 1.542 0 2.793-1.156 2.793-2.58-.002-1.32-1.083-2.427-2.504-2.563v-.004h-5.442V16.75h5.442v-.01l.12.01h.024v.003c4.12.212 7.344 3.355 7.352 7.166 0 3.97-3.45 7.147-7.75 7.147zM0 31.05v-9.695h4.953v9.695z"/>
+				</g>
+			</svg>
+		</a>
+		<button type="button" id="mobileNavigationTrigger" class="hamburger absolute-center-y" aria-expanded="false" aria-label="Open menu" aria-controls="navigation">
+			<span aria-hidden="true"></span>
+		</button>
+	</nav>
+
+	<!-- Main menu: a top bar on desktop, a full-screen menu on mobile. -->
+	<nav id="navigation" class="navigation spread tween affix top top-bar" style="width:100%" aria-label="Main">
+		<div class="top-bar-left">
+			<ul class="menu">
+				<li class="topbar-title">
+					<a id="logo" class="logo tween" href="../../" aria-label="Jesús Bejarano, home">
+						<svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" width="32" height="33.138" viewBox="0 0 29.999998 31.066779">
+							<g fill="#039be5">
+								<path d="M3.98 4.582V.006h18.672v4.576z"/>
+								<path d="M22.25 0c-3.227 0-6.153 1.797-7.305 4.58h7.004c.087-.007.176-.012.265-.012 1.542 0 2.793 1.155 2.793 2.58-.002 1.32-1.083 2.426-2.504 2.562v.004h-5.442v4.602h5.442v.01l.12-.01h.024v-.002c4.12-.212 7.344-3.356 7.352-7.166C30 3.176 26.55 0 22.25 0zM0 .017v9.695h4.953V.017z"/>
+								<path d="M3.98 26.485v4.576h18.672v-4.575z"/>
+								<path d="M22.25 31.067c-3.227 0-6.153-1.797-7.305-4.582h7.004c.087.01.176.013.265.014 1.542 0 2.793-1.156 2.793-2.58-.002-1.32-1.083-2.427-2.504-2.563v-.004h-5.442V16.75h5.442v-.01l.12.01h.024v.003c4.12.212 7.344 3.355 7.352 7.166 0 3.97-3.45 7.147-7.75 7.147zM0 31.05v-9.695h4.953v9.695z"/>
+							</g>
+						</svg>
+					</a>
+				</li>
+			</ul>
+		</div>
+		<div class="top-bar-right">
+			<ul class="menu">
+				<li>
+					<ul class="vertical medium-horizontal menu">
+						<li><a href="../../">Home</a></li>
+						<li><a href="../../about/">About</a></li>
+						<li><a href="../../contact/">Contact</a></li>
+					</ul>
+				</li>
+				<li>
+					<ul class="menu">
+						<li><a aria-label="GitHub (opens in a new tab)" href="https://github.com/jbeja" target="_blank" rel="noopener"><svg aria-hidden="true" focusable="false"><use href="../../assets/svg/sprite.svg#github"></use></svg></a></li>
+						<li><a aria-label="LinkedIn (opens in a new tab)" href="https://ve.linkedin.com/in/jes%c3%bas-bejarano-33677758" target="_blank" rel="noopener"><svg aria-hidden="true" focusable="false"><use href="../../assets/svg/sprite.svg#linkedin"></use></svg></a></li>
+					</ul>
+				</li>
+			</ul>
+		</div>
+	</nav>
+</header>
+
+<main id="main" class="main pale row">
+	<header id="intro" class="intro text-center stack column">
+		<div class="featured line-through">
+			<a class="picture rounded-frame tween" href="../../" aria-hidden="true" tabindex="-1">
+				<img src="../../assets/img/default.svg" alt="">
+			</a>
+		</div>
+		<h1>Phantasoft’s Image Editor</h1>
+	</header>
+
+	<hr>
+
+	<header class="sample-summary column">
+		<p class="lead">An embeddable HTML5 image editor that Phantasoft S.R.L. integrates into many of its applications, with cropping, adjustments, filters, web image search and an undoable action history.</p>
+		<p class="sample-role">Lead Front-End Developer</p>
+	</header>
+
+	<figure class="sample-shot column">
+		<img class="rise" src="../../assets/img/samples/phantasoft-filters.png" width="682" height="339" alt="Filters panel with preset filter buttons, several applied to the preview">
+	</figure>
+
+	<article class="entry-content column">
+		<h3>The client</h3>
+
+		<p>Phantasoft S.R.L. is a software company whose applications needed to let users edit images without leaving the app.</p>
+
+		<h3>The challenge</h3>
+
+		<p>Rather than build image editing into each application separately, the Phantasoft team wanted a single editor it could embed in any of them. I was brought in as lead front-end developer to build it. The challenges were:</p>
+
+		<ul>
+			<li><strong>One editor for many apps.</strong> It had to be self-contained, so it could be dropped into different applications without changing them.</li>
+			<li><strong>Everything in the browser.</strong> All editing had to happen client-side with HTML5, with no plugins or desktop software.</li>
+			<li><strong>A full toolset in a small space.</strong> Cropping, adjustments, filters and image sourcing had to fit in a compact interface that stays easy to use.</li>
+			<li><strong>Results the host app can use.</strong> The edited image had to be handed back to the application that opened the editor.</li>
+		</ul>
+
+		<h3>The solution</h3>
+
+		<p>I built the complete editor in HTML5. Its interface pairs a tabbed sidebar, which holds the editing options, with a live image preview, so every change is visible as it is made.</p>
+
+		<ul>
+			<li><strong>Crop:</strong> drag a selection on the preview or enter exact coordinates, width and height, with an optional locked aspect ratio.</li>
+			<li><strong>Image search:</strong> search the web for an image and load it straight into the editor.</li>
+			<li><strong>Adjustments:</strong> flip, flop and rotate, plus sliders for brightness, vibrance, hue, clip, blur, contrast, saturation and exposure.</li>
+			<li><strong>Filters:</strong> 18 one-click preset filters, such as Vintage, Lomo and Nostalgia, which can be stacked.</li>
+			<li><strong>Action history:</strong> every change is logged in a history panel, with undo and redo.</li>
+			<li><strong>Export:</strong> name the file, choose its format and download it, or confirm to return the result to the host application.</li>
+		</ul>
+
+		<div class="gallery">
+			<figure>
+				<a class="gallery-link" href="../../assets/img/samples/phantasoft-crop.png">
+					<img src="../../assets/img/samples/phantasoft-crop.png" alt="Crop tool with a drag-to-select area and exact coordinate fields" width="682" height="339" loading="lazy">
+				</a>
+				<figcaption>Crop</figcaption>
+			</figure>
+			<figure>
+				<a class="gallery-link" href="../../assets/img/samples/phantasoft-image-search.png">
+					<img src="../../assets/img/samples/phantasoft-image-search.png" alt="Image search panel listing web results to load into the editor" width="682" height="339" loading="lazy">
+				</a>
+				<figcaption>Image search</figcaption>
+			</figure>
+			<figure>
+				<a class="gallery-link" href="../../assets/img/samples/phantasoft-adjustments.png">
+					<img src="../../assets/img/samples/phantasoft-adjustments.png" alt="Adjustments panel with flip, flop, rotate and sliders, applied to the preview" width="682" height="339" loading="lazy">
+				</a>
+				<figcaption>Adjustments</figcaption>
+			</figure>
+			<figure>
+				<a class="gallery-link" href="../../assets/img/samples/phantasoft-filters.png">
+					<img src="../../assets/img/samples/phantasoft-filters.png" alt="Filters panel with preset filter buttons, several applied to the preview" width="682" height="339" loading="lazy">
+				</a>
+				<figcaption>Filters</figcaption>
+			</figure>
+			<figure>
+				<a class="gallery-link" href="../../assets/img/samples/phantasoft-history.png">
+					<img src="../../assets/img/samples/phantasoft-history.png" alt="Action history panel listing applied changes with undo and redo arrows" width="682" height="339" loading="lazy">
+				</a>
+				<figcaption>Action history</figcaption>
+			</figure>
+		</div>
+
+		<h3>Technologies</h3>
+
+		<ul>
+			<li>HTML5 and the Canvas API for in-browser image processing</li>
+			<li>CamanJS for the image adjustments and preset filters</li>
+			<li>JavaScript for the editor and its embeddable interface</li>
+			<li>CSS for the tabbed sidebar and preview layout</li>
+		</ul>
+
+		<h3>Results</h3>
+
+		<ul>
+			<li><strong>One editor, many apps.</strong> The Phantasoft team could integrate the same editor into many of its applications instead of building image editing for each one.</li>
+			<li><strong>A complete toolset.</strong> Users get cropping, adjustments, filters, web image search and an undoable history without leaving the app they are working in.</li>
+		</ul>
+	</article>
+
+	<nav class="sample-next column" aria-label="Next project">
+		<a href="../yellowbook-cpe/">
+			<span class="sample-next-label">Next project</span>
+			<span class="sample-next-title">yellowbook-cpe.com <span aria-hidden="true">→</span></span>
+		</a>
+	</nav>
+</main>
+
+<footer id="footer" class="footer">
+	<div class="row">
+		<div class="column">
+			<div class="tob-bar">
+				<div class="top-bar-left">
+					<ul class="menu">
+						<li>
+							<p>Designed and developed by <strong>Jesús Bejarano</strong>.</p>
+							<p><small>&copy;&nbsp;<span id="year">2026</span> Jesús Bejarano. All rights reserved.</small></p>
+						</li>
+					</ul>
+				</div>
+				<div class="top-bar-right">
+					<nav aria-label="Social">
+						<ul class="menu simple">
+							<li><a aria-label="GitHub (opens in a new tab)" href="https://github.com/jbeja" target="_blank" rel="noopener"><svg aria-hidden="true" focusable="false"><use href="../../assets/svg/sprite.svg#github"></use></svg></a></li>
+							<li><a aria-label="LinkedIn (opens in a new tab)" href="https://ve.linkedin.com/in/jes%c3%bas-bejarano-33677758" target="_blank" rel="noopener"><svg aria-hidden="true" focusable="false"><use href="../../assets/svg/sprite.svg#linkedin"></use></svg></a></li>
+						</ul>
+					</nav>
+				</div>
+			</div>
+		</div>
+	</div>
+</footer>
+
+<script src="../../assets/js/main.js"></script>
+</body>
+</html>
